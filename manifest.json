@@ -1,20 +1,20 @@
-{
-  "id": "/Flower-Breeding/",
-  "name": "Flower Breeding Tracker",
-  "short_name": "FlowerBreeding",
-  "description": "Guida interattiva per combinazioni e incroci dei fiori di Petit Planet.",
-  "start_url": "/Flower-Breeding/",
-  "scope": "/Flower-Breeding/",
-  "display": "standalone",
-  "orientation": "portrait",
-  "background_color": "#f6f2e4",
-  "theme_color": "#f6f2e4",
-  "icons": [
+"icons": [
+    {
+      "src": "./icon.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
     {
       "src": "./icon.png",
       "sizes": "512x512",
       "type": "image/png",
-      "purpose": "any maskable"
+      "purpose": "any"
+    },
+    {
+      "src": "./icon.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
-}
