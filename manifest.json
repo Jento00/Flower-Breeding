@@ -1,0 +1,20 @@
+{
+  "name": "Flower Breeding Tracker",
+  "short_name": "FlowerBreeding",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#4f46e5",
+  "icons": [
+    {
+      "src": "https://via.placeholder.com/192.png?text=FB",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "https://via.placeholder.com/512.png?text=FB",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
