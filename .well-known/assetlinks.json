@@ -3,6 +3,6 @@
       "target": {
         "namespace": "android_app",
         "package_name": "io.github.jento00.twa",
-        "sha256_cert_fingerprints": ["F2:39:CC:B1:78:5F:8D:42:F8:E5:06:89:02:D3:9D:11:FD:FC:92:50:C2:0D:38:B2:C9:9A:C7:B9:B6:68:5A:54"]
+        "sha256_cert_fingerprints": ["89:3A:8E:EF:B2:35:24:D7:C5:D2:50:5B:A9:88:3D:A6:23:FD:FD:E5:A0:B9:D0:4C:5B:DA:6E:6C:F0:19:4C:1F"]
       }
     }]
